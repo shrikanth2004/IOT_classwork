@@ -1,0 +1,22 @@
+// C++ code
+const int ledpins[] = {1, 2, 3, 4, 5};
+const int numleds = 5;
+
+void setup() {
+  for (int i = 0; i < numleds; i++) {
+    pinMode(ledpins[i], OUTPUT);
+  }
+}
+
+void loop() {
+  for (int i = 0; i < numleds; i++) {
+    digitalWrite(ledpins[i], HIGH);
+  }
+  delay(1000);
+
+
+  for (int i = 0; i < numleds; i++) {
+    digitalWrite(ledpins[i], LOW);
+  }
+  delay(1000); 
+}
